@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>products</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+
+</head>
+<body>
+
+<header class="header">
+
+    <a href="index.html" class="logo"> OPTIQUE </a>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">home</a></li>
+            <li><a href="products.html">products</a></li>
+            <li><a href="#">pages +</a>
+                <ul>
+                    <li><a href="about.html">about</a></li>
+                    <li><a href="blogs.html">blogs</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.html">contact</a></li>
+            <li><a href="#">account +</a>
+                <ul>
+                    <li><a href="login.html">login</a></li>
+                    <li><a href="register.html">register</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    
+    <div class="icons">
+        <div id="menu-btn" class="fas fa-bars"></div>
+        <div id="search-btn" class="fas fa-search"></div>
+        <div id="theme-btn" class="fas fa-sun"></div> 
+        <a href="cart.html" class="fas fa-shopping-cart cart-icon-container">
+            <span id="cart-count">0</span>
+        </a>
+        <a href="login.html" class="fas fa-user"></a>
+    </div>
+
+    <form action="" class="search-form">
+        <input type="search" name="" placeholder="search here..." id="search-box" onkeyup="searchProducts()">
+        <label for="search-box" class="fas fa-search"></label>
+    </form>
+
+</header>
+
+<section class="heading">
+    <h1>our products</h1>
+    <p> <a href="index.html">home</a> >> products </p>
+</section>
+
+<section class="products">
+
+    <h1 class="title"> featured products </h1>
+
+    <div class="box-container">
+        
+        <div class="box" data-name="APEX" data-price="30.00" data-img="images/product-1.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a> 
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a> 
+                     </div>
+                
+                <img src="images/product-1.jpg" alt="APEX Front View" class="main-product-img">
+                
+                <div class="product-views">
+                    <img src="images/product-1.jpg" alt="Front View" data-src="images/product-1.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-1-side.jpg" alt="Side View" data-src="images/product-1-side.jpg" class="view-thumbnail">
+                    <img src="images/product-1-top.jpg" alt="Top View" data-src="images/product-1-top.jpg" class="view-thumbnail">
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>APEX</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$30.00 <span>$35.00</span></div>
+            </div>
+        </div>
+        
+        <div class="box" data-name="AWAVE" data-price="20.00" data-img="images/product-2.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a>
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a>
+                </div>
+                <img src="images/product-2.jpg" alt="AWAVE Front View" class="main-product-img">
+                <div class="product-views">
+                    <img src="images/product-2.jpg" alt="Front View" data-src="images/product-2.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-2-side.jpg" alt="Side View" data-src="images/product-2-side.jpg" class="view-thumbnail">
+                    <img src="images/product-2-top.jpg" alt="Top View" data-src="images/product-2-top.jpg" class="view-thumbnail">
+                </div>
+            </div>
+            <div class="content">
+                <h3>AWAVE</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.00 <span>$25.00</span></div>
+            </div>
+        </div>
+        
+        <div class="box" data-name="BRUTAL" data-price="20.00" data-img="images/product-3.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a>
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a>
+                </div>
+                <img src="images/product-3.jpg" alt="BRUTAL Front View" class="main-product-img">
+                <div class="product-views">
+                    <img src="images/product-3.jpg" alt="Front View" data-src="images/product-3.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-3-side.jpg" alt="Side View" data-src="images/product-3-side.jpg" class="view-thumbnail">
+                    <img src="images/product-3-top.jpg" alt="Top View" data-src="images/product-3-top.jpg" class="view-thumbnail">
+                </div>
+            </div>
+            <div class="content">
+                <h3>BRUTAL</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.00 <span>$25.00</span></div>
+            </div>
+        </div>
+
+        <div class="box" data-name="G0XX" data-price="20.00" data-img="images/product-4.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a>
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a>
+                </div>
+                <img src="images/product-4.jpg" alt="G0XX Front View" class="main-product-img">
+                <div class="product-views">
+                    <img src="images/product-4.jpg" alt="Front View" data-src="images/product-4.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-4-side.jpg" alt="Side View" data-src="images/product-4-side.jpg" class="view-thumbnail">
+                    <img src="images/product-4-top.jpg" alt="Top View" data-src="images/product-4-top.jpg" class="view-thumbnail">
+                </div>
+            </div>
+            <div class="content">
+                <h3>G0XX</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.00 <span>$25.00</span></div>
+            </div>
+        </div>
+
+        <div class="box" data-name="YTT" data-price="20.00" data-img="images/product-5.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a>
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a>
+                </div>
+                <img src="images/product-5.jpg" alt="YTT Front View" class="main-product-img">
+                <div class="product-views">
+                    <img src="images/product-5.jpg" alt="Front View" data-src="images/product-5.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-5-side.jpg" alt="Side View" data-src="images/product-5-side.jpg" class="view-thumbnail">
+                    <img src="images/product-5-top.jpg" alt="Top View" data-src="images/product-5-top.jpg" class="view-thumbnail">
+                </div>
+            </div>
+            <div class="content">
+                <h3>YTT</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.00 <span>$25.00</span></div>
+            </div>
+        </div>
+
+        <div class="box" data-name="MOSH" data-price="20.00" data-img="images/product-6.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a>
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a>
+                </div>
+                <img src="images/product-6.jpg" alt="MOSH Front View" class="main-product-img">
+                <div class="product-views">
+                    <img src="images/product-6.jpg" alt="Front View" data-src="images/product-6.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-6-side.jpg" alt="Side View" data-src="images/product-6-side.jpg" class="view-thumbnail">
+                    <img src="images/product-6-top.jpg" alt="Top View" data-src="images/product-6-top.jpg" class="view-thumbnail">
+                </div>
+            </div>
+            <div class="content">
+                <h3>MOSH</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="price">$20.00 <span>$25.00</span></div>
+            </div>
+        </div>
+
+        <div class="box" data-name="N0IZ VEIL" data-price="20.00" data-img="images/product-7.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a>
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a>
+                    
+                </div>
+                <img src="images/product-7.jpg" alt="N0IZ VEIL Front View" class="main-product-img">
+                <div class="product-views">
+                    <img src="images/product-7.jpg" alt="Front View" data-src="images/product-7.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-7-side.jpg" alt="Side View" data-src="images/product-7-side.jpg" class="view-thumbnail">
+                    <img src="images/product-7-top.jpg" alt="Top View" data-src="images/product-7-top.jpg" class="view-thumbnail">
+                </div>
+            </div>
+            <div class="content">
+                <h3>N0IZ VEIL</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.00 <span>$25.00</span></div>
+            </div>
+        </div>
+
+        <div class="box" data-name="EDEN" data-price="20.00" data-img="images/product-8.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a>
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a>
+                    
+                </div>
+                <img src="images/product-8.jpg" alt="EDEN Front View" class="main-product-img">
+                <div class="product-views">
+                    <img src="images/product-8.jpg" alt="Front View" data-src="images/product-8.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-8-side.jpg" alt="Side View" data-src="images/product-8-side.jpg" class="view-thumbnail">
+                    <img src="images/product-8-top.jpg" alt="Top View" data-src="images/product-8-top.jpg" class="view-thumbnail">
+                </div>
+            </div>
+            <div class="content">
+                <h3>EDEN</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.00 <span>$25.00</span></div>
+            </div>
+        </div>
+
+        <div class="box" data-name="THIRD KIND" data-price="20.00" data-img="images/product-9.jpg">
+            <div class="image product-gallery">
+                <div class="icons">
+                    <a href="#" class="fas fa-shopping-cart add-to-cart-btn"></a>
+                    <a href="#" class="far fa-heart add-to-wishlist-btn"></a>
+                    
+                </div>
+                <img src="images/product-9.jpg" alt="THIRD KIND Front View" class="main-product-img">
+                <div class="product-views">
+                    <img src="images/product-9.jpg" alt="Front View" data-src="images/product-9.jpg" class="view-thumbnail active-view">
+                    <img src="images/product-9-side.jpg" alt="Side View" data-src="images/product-9-side.jpg" class="view-thumbnail">
+                    <img src="images/product-9-top.jpg" alt="Top View" data-src="images/product-9-top.jpg" class="view-thumbnail">
+                </div>
+            </div>
+            <div class="content">
+                <h3>THIRD KIND</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.00 <span>$25.00</span></div>
+            </div>
+        </div>
+
+    </div>
+    
+</section>
+
+<section class="footer">
+
+    <div class="box-container">
+
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="index.html"> <i class="fas fa-angle-right"></i> home</a>
+            <a href="products.html"> <i class="fas fa-angle-right"></i> products</a>
+            <a href="about.html"> <i class="fas fa-angle-right"></i> about</a>
+            <a href="blogs.html"> <i class="fas fa-angle-right"></i> blogs</a>
+            <a href="contact.html"> <i class="fas fa-angle-right"></i> contact</a>
+            <a href="login.html"> <i class="fas fa-angle-right"></i> login</a>
+            <a href="register.html"> <i class="fas fa-angle-right"></i> register</a>
+            <a href="cart.html"> <i class="fas fa-angle-right"></i> cart</a>
+        </div>
+
+        <div class="box">
+            <h3>extra links</h3>
+            <a href="myaccount.html"> <i class="fas fa-angle-right"></i> my account </a>
+            <a href="cart.html"> <i class="fas fa-angle-right"></i> my order </a>
+            <a href="wishlist.html"> <i class="fas fa-angle-right"></i> my wishlist </a>
+            <a href="terms.html"> <i class="fas fa-angle-right"></i> terms of use </a>
+            <a href="privacy.html"> <i class="fas fa-angle-right"></i> privacy policy </a>
+        </div>
+
+        <div class="box">
+            <h3>follow us</h3>
+            <a href="https://www.facebook.com/0tique"> <i class="fab fa-facebook-f"></i> facebook </a>
+            <a href="#"> <i class="fab fa-twitter"></i> twitter </a>
+            <a href="https://www.instagram.com/opt.ique"> <i class="fab fa-instagram"></i> instagram </a>
+            <a href="#"> <i class="fab fa-pinterest"></i> pinterest </a>
+            <a href="#"> <i class="fab fa-linkedin"></i> linkedin </a>
+            <a href="#"> <i class="fab fa-github"></i> github </a>
+        </div>
+
+        <div class="box">
+            <h3>newsletter</h3>
+            <p>subscribe for latest updates</p>
+            <form action="">
+                <input type="email" placeholder="enter your email">
+                <input type="submit" value="subscribe" class="btn">
+            </form>
+        </div>
+
+    </div>
+
+    <div class="credit"> created by OPTIQUE <span></span> | all rights reserved </div>
+
+</section>
+
+</body>
+</html>
